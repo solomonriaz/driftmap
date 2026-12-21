@@ -1,0 +1,98 @@
+[
+  {
+    "loss": 0,
+    "method": "send once",
+    "agreed": 0,
+    "runs": 20,
+    "rounds": null,
+    "megabytes": 1.06
+  },
+  {
+    "loss": 0,
+    "method": "whole map",
+    "agreed": 20,
+    "runs": 20,
+    "rounds": 2.4,
+    "megabytes": 27.15
+  },
+  {
+    "loss": 0,
+    "method": "driftmap",
+    "agreed": 20,
+    "runs": 20,
+    "rounds": 2.4,
+    "megabytes": 5.3
+  },
+  {
+    "loss": 0.3,
+    "method": "send once",
+    "agreed": 0,
+    "runs": 20,
+    "rounds": null,
+    "megabytes": 1.06
+  },
+  {
+    "loss": 0.3,
+    "method": "whole map",
+    "agreed": 20,
+    "runs": 20,
+    "rounds": 4.2,
+    "megabytes": 27.68
+  },
+  {
+    "loss": 0.3,
+    "method": "driftmap",
+    "agreed": 20,
+    "runs": 20,
+    "rounds": 4.2,
+    "megabytes": 7.1
+  },
+  {
+    "loss": 0.6,
+    "method": "send once",
+    "agreed": 0,
+    "runs": 20,
+    "rounds": null,
+    "megabytes": 1.06
+  },
+  {
+    "loss": 0.6,
+    "method": "whole map",
+    "agreed": 20,
+    "runs": 20,
+    "rounds": 8.6,
+    "megabytes": 28.96
+  },
+  {
+    "loss": 0.6,
+    "method": "driftmap",
+    "agreed": 20,
+    "runs": 20,
+    "rounds": 8.6,
+    "megabytes": 10.76
+  },
+  {
+    "loss": 0.9,
+    "method": "send once",
+    "agreed": 0,
+    "runs": 20,
+    "rounds": null,
+    "megabytes": 1.06
+  },
+  {
+    "loss": 0.9,
+    "method": "whole map",
+    "agreed": 20,
+    "runs": 20,
+    "rounds": 35.6,
+    "megabytes": 36.54
+  },
+  {
+    "loss": 0.9,
+    "method": "driftmap",
+    "agreed": 20,
+    "runs": 20,
+    "rounds": 35.6,
+    "megabytes": 24.08
+  }
+]
